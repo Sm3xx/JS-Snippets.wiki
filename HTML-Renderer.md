@@ -32,7 +32,7 @@ WRITER.renderHTML({
 - **settings**: some settings for the earlier mentioned features - Optional
 - **formatter**: Custom functions to format values specificly - Optional
 
-### `WRITER.getHtmlString(template, data, variableBeginning, variableEnding)`
+### `WRITER.getHtmlString(template, data, beginning, ending)`
 Returns a HTML String with the replaced variables of the string.
 
 ```js
@@ -41,8 +41,8 @@ WRITER.getHtmlString(html, data, '{{', '}}');
 
 - **html**: HTML-Template with variables in it
 - **data**: Single JSON-Object or an Array with JSON-Objects in it with equal propertynames like the variable names in the HTML-Template
-- **variableBeginning** Characters that mark a beginning of a variable in the string
-- **variableEnding** Characters that mark the ending of a variable in the string
+- **beginning**: Characters that mark a beginning of a variable in the string
+- **ending**: Characters that mark the ending of a variable in the string
 
 ## Data Format
 As mentioned earlier the format for the data that is given to those functions has to be a JSON-Object or an Array of JSON-Objects.
