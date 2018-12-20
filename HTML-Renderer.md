@@ -1,5 +1,3 @@
-# HTML-Renderer
-
 This takes in a HTML-String with variables and produces a new HTML-String with the correct values for the variables.
 
 ## Features
